@@ -90,4 +90,9 @@ footer {
 
   .aside1 { grid-area: aside1; }
   .aside2 { grid-area: aside2; }
+
+  main {
+    grid-template-columns: repeat(3, 1fr);
+    grid-auto-rows: auto;
+  }
 }
